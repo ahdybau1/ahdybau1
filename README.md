@@ -1,4 +1,4 @@
-# Dylanne Baudouin Ahoufack
+# AHOUFACK Dylanne Baudouin
 
 **Computer Engineering student · Applied Mathematics · Scientific Computing**
 
